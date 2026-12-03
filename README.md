@@ -53,7 +53,7 @@ The project will cover realistic first-line support incidents, including:
 
 ## 📂 Project Documentation
 
-Project documentation, troubleshooting procedures and screenshots will be added as the lab progresses.
+
 
 
 
