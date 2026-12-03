@@ -55,13 +55,5 @@ The project will cover realistic first-line support incidents, including:
 
 Project documentation, troubleshooting procedures and screenshots will be added as the lab progresses.
 
-## 📈 Project Progress
 
-- [ ] Set up Spiceworks Cloud Help Desk
-- [ ] Configure the helpdesk environment
-- [ ] Create fictional employee scenarios
-- [ ] Complete realistic support tickets
-- [ ] Document troubleshooting procedures
-- [ ] Capture screenshots and evidence
-- [ ] Complete final project review
 
